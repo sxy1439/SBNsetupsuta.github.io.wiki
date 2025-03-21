@@ -1,8 +1,9 @@
 Welcome to the SBNsetupsuta.github.io wiki!
 
-For setting up your VNC (it’s faster and recommended if you are remote)
+##For setting up your VNC (it’s faster and recommended if you are remote)
 
-step1 : Copy the following text into your local (e.g. laptop's) $HOME/.ssh/config.  If the config file does not exist, create it..
+**step1** : Copy the following text into your local (e.g. laptop's) $HOME/.ssh/config.  If the config file does not exist, create it..
+
 Host sbndgpvm03
   HostName sbndgpvm03.fnal.gov
   User yadav
