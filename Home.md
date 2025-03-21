@@ -21,12 +21,9 @@ Change username and sbndgpvm number (if you prefer any other machine out of four
 
 ## Getting the files and the events to see on the event display
 
-**step1** : ssh -Y username@sbndgpvm03.FNAL.GOV
-
-**step2** : sh /exp/$(id -ng)/data/users/vito/podman/start_SL7dev_jsl.sh
-
-**step3** : source /cvmfs/sbnd.opensciencegrid.org/products/sbnd/setup_sbnd.sh
-
+**step1** : ssh -Y username@sbndgpvm03.FNAL.GOV  
+**step2** : sh /exp/$(id -ng)/data/users/vito/podman/start_SL7dev_jsl.sh  
+**step3** : source /cvmfs/sbnd.opensciencegrid.org/products/sbnd/setup_sbnd.sh  
 **step4** : go to your app area (cd /exp/sbnd/app/users/<username>)
 **step5** : setup sbndcode v09_93_01_02
 **step6** : setup fife_utils 
