@@ -4,6 +4,7 @@ Welcome to the SBNsetupsuta.github.io wiki!
 
 **step1** : Copy the following text into your local (e.g. laptop's) $HOME/.ssh/config.  If the config file does not exist, create it..
 
+```
 Host sbndgpvm03
   HostName sbndgpvm03.fnal.gov
   User yadav
@@ -13,6 +14,7 @@ Host sbndgpvm03
   GSSAPIAuthentication yes
   GSSAPIDelegateCredentials yes
   LocalForward 5901 localhost:64855
+```
 
 Change username and sbndgpvm number (if you prefer any other machine out of four we have)
 
