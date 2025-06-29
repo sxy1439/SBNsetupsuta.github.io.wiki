@@ -40,8 +40,8 @@ So, maybe save this output from step10 path to a .txt file
 ## Running TITUS for event display
 
 **step1** : Connect to the gpvm using "ssh sbndgpvm03" (and -NOT- "ssh sbndgpvm03.fnal.gov")  
-**step2** : sh /exp/$(id -ng)/data/users/vito/podman/start_SL7dev_jsl.sh  
-**step3** : source /nashome/d/dbrailsf/setupVNC.sh  
+**step2** : source /nashome/d/dbrailsf/setupVNC.sh   
+**step3** : sh /exp/$(id -ng)/data/users/vito/podman/start_SL7dev_jsl.sh 
 Ignore the instructions that will pop-up on the screen. You have already done the setups mentioned here.  
 **step4** : Open your vnc client on your localmachine (e.g. laptop) and point it towards 'localhost:5901'.  On a mac, run 'open vnc://localhost:5901' in a new terminal window  
 **step5** : source /exp/sbnd/app/users/sbnd/static_evd/setup.sh  
